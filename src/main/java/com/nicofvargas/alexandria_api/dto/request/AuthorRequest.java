@@ -20,7 +20,7 @@ public class AuthorRequest {
     @NotNull(message = "La fecha de nacimiento no puede estar vacia.")
     @Past(message = "La fecha de nacimiento debe ser una fecha pasada.")
     private LocalDate birthDate;
-    @NotBlank(message = "La nacionalidad no puede estar vacia.")
-    private String nationality;
+    @NotBlank(message = "El pais no puede estar vacia.")
+    private String country;
     private String biography;
 }

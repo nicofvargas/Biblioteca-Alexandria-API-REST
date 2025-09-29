@@ -31,7 +31,7 @@ public class AuthorEntity {
     private LocalDate birthDate;
 
     @Column
-    private String nationality;
+    private String country;
 
     @Column
     private String biography;

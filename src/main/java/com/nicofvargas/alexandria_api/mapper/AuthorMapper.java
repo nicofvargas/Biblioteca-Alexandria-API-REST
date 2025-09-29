@@ -15,7 +15,7 @@ public class AuthorMapper {
         authorEntity.setFirstName(authorRequest.getFirstName());
         authorEntity.setLastName(authorRequest.getLastName());
         authorEntity.setBirthDate(authorRequest.getBirthDate());
-        authorEntity.setNationality(authorRequest.getNationality());
+        authorEntity.setCountry(authorRequest.getCountry());
         authorEntity.setBiography(authorRequest.getBiography());
 
         return authorEntity;
@@ -28,7 +28,7 @@ public class AuthorMapper {
         authorResponse.setFirstName(authorEntity.getFirstName());
         authorResponse.setLastName(authorEntity.getLastName());
         authorResponse.setBirthDate(authorEntity.getBirthDate());
-        authorResponse.setNationality(authorEntity.getNationality());
+        authorResponse.setCountry(authorEntity.getCountry());
         authorResponse.setBiography(authorEntity.getBiography());
 
         return authorResponse;

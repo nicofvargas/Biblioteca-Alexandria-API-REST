@@ -5,7 +5,6 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDate;
-import java.util.Set;
 
 @Data
 @AllArgsConstructor
@@ -15,7 +14,7 @@ public class AuthorResponse {
     private String firstName;
     private String lastName;
     private LocalDate birthDate;
-    private String nationality;
+    private String country;
     private String biography;
 
     //relacion

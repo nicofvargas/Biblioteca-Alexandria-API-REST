@@ -1,7 +1,6 @@
 package com.nicofvargas.alexandria_api.mapper;
 
 import com.nicofvargas.alexandria_api.dto.request.BookRequest;
-import com.nicofvargas.alexandria_api.dto.response.AuthorShortResponse;
 import com.nicofvargas.alexandria_api.dto.response.BookResponse;
 import com.nicofvargas.alexandria_api.dto.response.GenreResponse;
 import com.nicofvargas.alexandria_api.entity.BookEntity;
